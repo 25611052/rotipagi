@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roti Pagi - Roti & Kue Segar</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- File CSS Kita -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="page-top">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold" href="#page-top">
+                <img src="img/logo-roti.jpeg" alt="Logo" width="40" height="40" class="me-2 rounded-circle">
+                Roti Pagi
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#page-top">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Layanan</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#kue-custom">Pemesanan Kue Custom</a></li>
+                            <li><a class="dropdown-item" href="#pesanan-online">Pemesanan Online</a></li>
+                            <li><a class="dropdown-item" href="#hampers">Paket Hampers</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#produk">Daftar Produk</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Jumbotron -->
+    <header class="hero-section text-center text-white d-flex align-items-center">
+        <div class="container overlay">
+            <h1 class="display-4 fw-bold mb-4">Selamat Datang di Roti Pagi</h1>
+            <p class="lead mb-4">Roti dan kue dipanggang segar setiap pagi, siap dinikmati di toko maupun diantar ke rumah.</p>
+            <a href="#produk" class="btn btn-warning btn-lg text-dark fw-bold px-4 py-2">Lihat Produk</a>
+        </div>
+    </header>
+
+    <!-- Tentang Kami -->
+    <section class="py-5" id="about">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Tentang Kami</h2>
+                <hr class="section-divider">
+            </div>
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4">
+                    <p class="fs-5 mb-4">Roti Pagi adalah toko roti dengan 1 outlet, 5 karyawan, dan sekitar 25 jenis produk.</p>
+                    <ul class="list-unstyled fs-5" style="line-height: 2.5;">
+                        <li><i class="fas fa-store text-warning me-3"></i> Beli di tempat (Ambil di Toko)</li>
+                        <li><i class="fas fa-motorcycle text-warning me-3"></i> Pesan antar ke alamat Anda</li>
+                        <li><i class="fas fa-clock text-warning me-3"></i> Jam buka: setiap hari, 06.00 - 20.00 WIB</li>
+                        <li><i class="fas fa-map-marker-alt text-warning me-3"></i> Jl. Kaliurang Km 5, Sleman, Yogyakarta</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <div class="ratio ratio-4x3 shadow rounded overflow-hidden">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.9511180789877!2d110.3767795!3d-7.6931446!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a5e9de51e9d89%3A0x4027a76e352e3a0!2sJl.%20Kaliurang%20Km%205%2C%20Sleman!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Kue Custom -->
+    <section class="py-5 bg-light" id="kue-custom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Pemesanan Kue Custom</h2>
+                <p class="text-muted">Pesan kue untuk momen spesial Anda.</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form id="formKueCustom" class="bg-white p-4 rounded shadow-sm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Nama Lengkap</label>
+                                <input type="text" class="form-control" name="nama" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Jenis Kue</label>
+                                <select class="form-select" name="jenis_kue" required>
+                                    <option value="" selected disabled>Pilih Jenis Kue...</option>
+                                    <option value="Kue Ulang Tahun">Kue Ulang Tahun</option>
+                                    <option value="Kue Pernikahan">Kue Pernikahan</option>
+                                    <option value="Snack Box">Snack Box</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Tanggal Pengambilan</label>
+                                <input type="date" class="form-control" name="tanggal" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Jumlah Pesanan</label>
+                                <input type="number" class="form-control" name="jumlah" min="1" required>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label class="form-label fw-bold">Nomor WhatsApp</label>
+                                <input type="tel" class="form-control" name="wa" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 fw-bold py-2">Kirim Pesanan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Pemesanan Online -->
+    <section class="py-5" id="pesanan-online">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Pemesanan Online</h2>
+                <p class="text-muted">Pesan roti favorit Anda untuk diantar atau diambil.</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form id="formPesananOnline" class="bg-white p-4 rounded shadow-sm border">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Nama Lengkap</label>
+                                <input type="text" class="form-control" name="nama" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Pilihan Produk</label>
+                                <select class="form-select" name="produk" required>
+                                    <option value="" selected disabled>Pilih Produk...</option>
+                                    <option value="Almond Croffle">Almond Croffle</option>
+                                    <option value="Baguette">Baguette</option>
+                                    <option value="Cinnamon Roll">Cinnamon Roll</option>
+                                    <option value="Cream Bagel">Cream Bagel</option>
+                                    <option value="Croissant">Croissant</option>
+                                    <option value="Salted Bread">Salted Bread</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Jumlah</label>
+                                <input type="number" class="form-control" name="jumlah" min="1" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Metode Pengambilan</label>
+                                <select class="form-select" name="metode" required>
+                                    <option value="" selected disabled>Pilih Metode...</option>
+                                    <option value="Ambil di Toko">Ambil di Toko</option>
+                                    <option value="Diantar">Diantar</option>
+                                </select>
+                            </div>
+                            <div class="col-md-12 mb-4">
+                                <label class="form-label fw-bold">Nomor WhatsApp</label>
+                                <input type="tel" class="form-control" name="wa" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 fw-bold py-2">Kirim Pesanan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hampers -->
+    <section class="py-5 bg-light" id="hampers">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Paket Hampers</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-5 mb-4">
+                    <div class="card h-100 shadow-sm border-0 text-center p-4">
+                        <h3 class="card-title fw-bold">Hampers Hemat</h3>
+                        <p class="text-muted">Isi: 3 Roti Pilihan + Kartu Ucapan</p>
+                        <h4 class="text-warning mb-4">Rp 75.000</h4>
+                        <a href="https://wa.me/6281234567890" class="btn btn-success mt-auto" target="_blank"><i class="fab fa-whatsapp"></i> Hubungi via WhatsApp</a>
+                    </div>
+                </div>
+                <div class="col-md-5 mb-4">
+                    <div class="card h-100 shadow-sm border-0 text-center p-4">
+                        <h3 class="card-title fw-bold">Hampers Spesial</h3>
+                        <p class="text-muted">Isi: 6 Roti Premium + Selai</p>
+                        <h4 class="text-warning mb-4">Rp 150.000</h4>
+                        <a href="https://wa.me/6281234567890" class="btn btn-success mt-auto" target="_blank"><i class="fab fa-whatsapp"></i> Hubungi via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daftar Produk -->
+    <section class="py-5" id="produk">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Daftar Produk</h2>
+            </div>
+            <div class="row">
+                <!-- Produk 1 -->
+                <div class="col-lg-4 col-sm-6 mb-4">
+                    <div class="card shadow-sm border-0">
+                        <img src="img/produk/almond-croffle.jpeg" class="card-img-top" alt="Almond Croffle" style="height: 250px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Almond Croffle</h5>
+                            <p class="text-muted mb-0">Rp 22.000</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Produk 2 -->
+                <div class="col-lg-4 col-sm-6 mb-4">
+                    <div class="card shadow-sm border-0">
+                        <img src="img/produk/baguette.jpeg" class="card-img-top" alt="Baguette" style="height: 250px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Baguette</h5>
+                            <p class="text-muted mb-0">Rp 22.000</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Produk 3 -->
+                <div class="col-lg-4 col-sm-6 mb-4">
+                    <div class="card shadow-sm border-0">
+                        <img src="img/produk/cinnamonroll.jpeg" class="card-img-top" alt="Cinnamon Roll" style="height: 250px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Cinnamon Roll</h5>
+                            <p class="text-muted mb-0">Rp 17.000</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Produk 4 -->
+                <div class="col-lg-4 col-sm-6 mb-4">
+                    <div class="card shadow-sm border-0">
+                        <img src="img/produk/cream-bagel.jpeg" class="card-img-top" alt="Cream Bagel" style="height: 250px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Cream Bagel</h5>
+                            <p class="text-muted mb-0">Rp 28.000</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Produk 5 -->
+                <div class="col-lg-4 col-sm-6 mb-4">
+                    <div class="card shadow-sm border-0">
+                        <img src="img/produk/croissant.jpeg" class="card-img-top" alt="Croissant" style="height: 250px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Croissant</h5>
+                            <p class="text-muted mb-0">Rp 18.000</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Produk 6 -->
+                <div class="col-lg-4 col-sm-6 mb-4">
+                    <div class="card shadow-sm border-0">
+                        <img src="img/produk/salted-bread.jpeg" class="card-img-top" alt="Salted Bread" style="height: 250px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Salted Bread</h5>
+                            <p class="text-muted mb-0">Rp 15.000</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4 text-white text-center">
+        <div class="container">
+            <p class="mb-2">Jl. Kaliurang Km 5, Sleman, Yogyakarta</p>
+            <p class="mb-2">Kontak: 0812-3456-7890 | Email: halo@rotipagi.com</p>
+            <div class="social-icons mt-3">
+                <a href="#" class="text-white mx-2"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fab fa-whatsapp fa-2x"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fab fa-tiktok fa-2x"></i></a>
+            </div>
+            <p class="mt-4 mb-0 text-muted">&copy; 2026 Roti Pagi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- File JS Kita -->
+    <script src="script.js"></script>
+</body>
+</html>
