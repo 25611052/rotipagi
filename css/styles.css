@@ -2,7 +2,7 @@
 :root {
     --primary-color: #A8E6CF;    /* Hijau Pastel */
     --secondary-color: #FFC4E1;  /* Pink Pastel */
-    --text-dark: #2B3A3A;        /* Warna teks hijau gelap/abu */
+    --text-dark: #2B3A3A;        /* Warna teks gelap */
     --bg-light: #F4FFF8;         /* Latar section putih kehijauan */
 }
 
@@ -36,27 +36,24 @@ h1, h2, h3, h4, h5, h6 {
 .navbar-brand {
     color: var(--text-dark) !important;
 }
-/* Memperbaiki teks menu agar terlihat */
 .navbar-nav .nav-link {
     color: var(--text-dark) !important; 
     font-weight: 600;
     margin-left: 10px;
 }
 .navbar-nav .nav-link:hover {
-    color: #FF9EBB !important; /* Pink agak gelap saat di-hover */
+    color: #FF9EBB !important;
 }
 
-/* Jumbotron / Hero Section */
+/* Jumbotron */
 .hero-section {
     background-color: var(--primary-color); 
     background-size: cover;
     background-position: center;
-    min-height: 100vh; /* Memenuhi 1 layar penuh */
-    padding-top: 80px; /* Memberi jarak agar tidak tertutup navbar */
+    min-height: 100vh; 
+    padding-top: 80px; 
     position: relative;
 }
-
-/* Overlay dibuat putih transparan agar teks gelap terbaca jelas */
 .hero-section .overlay {
     background: rgba(255, 255, 255, 0.85); 
     padding: 50px;
@@ -65,15 +62,13 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--text-dark) !important;
     box-shadow: 0 10px 30px rgba(0,0,0,0.1);
 }
-
-/* Mengubah teks putih bawaan HTML menjadi gelap di dalam overlay */
 .hero-section h1, .hero-section p {
     color: var(--text-dark) !important;
 }
 
 /* Tombol */
 .btn-primary {
-    background-color: var(--secondary-color) !important; /* Tombol form jadi Pink */
+    background-color: var(--secondary-color) !important; 
     border-color: var(--secondary-color) !important;
     color: var(--text-dark) !important;
     font-weight: 600;
@@ -84,7 +79,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .btn-warning {
-    background-color: var(--primary-color) !important; /* Tombol "Lihat Produk" jadi Hijau */
+    background-color: var(--primary-color) !important; 
     border-color: var(--primary-color) !important;
     color: var(--text-dark) !important;
 }
@@ -93,12 +88,11 @@ h1, h2, h3, h4, h5, h6 {
     border-color: #87D4B8 !important;
 }
 
-/* Background section selang-seling */
 .bg-light {
     background-color: var(--bg-light) !important;
 }
 
-/* Card Hampers & Produk */
+/* Card */
 .card {
     transition: transform 0.3s ease;
     border-radius: 15px;
