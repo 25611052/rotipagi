@@ -27,31 +27,34 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Navbar */
 .navbar {
-    background-color: #ffffff;
+    background-color: #ffffff !important;
     box-shadow: 0 4px 6px rgba(0,0,0,0.05);
 }
 .navbar-brand {
     color: var(--primary-color) !important;
 }
-.nav-link {
-    color: #333 !important;
-    font-weight: 500;
+/* Memaksa teks navbar menjadi gelap agar terlihat */
+.navbar-nav .nav-link {
+    color: #333333 !important; 
+    font-weight: 600;
     margin-left: 10px;
 }
-.nav-link:hover {
+.navbar-nav .nav-link:hover {
     color: var(--primary-color) !important;
 }
 
 /* Jumbotron / Hero Section */
 .hero-section {
-    background-color: var(--primary-color); /* Warna cadangan jika gambar gagal */
+    background-color: var(--primary-color); 
     background-size: cover;
     background-position: center;
-    height: 85vh;
+    /* min-height dibuat 100vh agar layar penuh, padding-top agar tidak tertutup navbar */
+    min-height: 100vh; 
+    padding-top: 76px; /* Tinggi navbar */
     position: relative;
 }
 .hero-section .overlay {
-    background: rgba(0, 0, 0, 0.5);
+    background: rgba(0, 0, 0, 0.6); /* Overlay digelapkan sedikit agar teks terbaca */
     padding: 40px;
     border-radius: 10px;
     max-width: 800px;
