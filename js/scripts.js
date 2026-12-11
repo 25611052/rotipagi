@@ -1,5 +1,5 @@
 // Link Web App dari Google Apps Script kamu
-const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxByOkSY-rT85uU0Snke2byaw87RGITa2s6jx2HIFsjvSjfqi9GXj6n0LLteV7Irv1s/exec';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz6Gq_i-aMLLIM6fYPmSKyoqSRHc_oNfwRG4r0x3OpPNuT1n-Mj85MycdgFElCEYMOeHQ/exec';
 
 // Menangani Form Pemesanan Kue Custom
 document.getElementById('formKueCustom').addEventListener('submit', function(e) {
