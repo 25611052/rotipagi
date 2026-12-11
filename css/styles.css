@@ -1,17 +1,20 @@
-/* Variabel Warna & Tipografi */
+/* Variabel Warna Pastel */
 :root {
-    --primary-color: #6F4E37;    /* Cokelat */
-    --secondary-color: #D9A441;  /* Emas */
-    --bg-light: #FFF4E0;         /* Krem */
+    --primary-color: #A8E6CF;    /* Hijau Pastel */
+    --secondary-color: #FFC4E1;  /* Pink Pastel */
+    --text-dark: #2B3A3A;        /* Warna teks hijau gelap/abu */
+    --bg-light: #F4FFF8;         /* Latar section putih kehijauan */
 }
 
 body {
     font-family: 'Poppins', sans-serif;
-    color: #333;
+    color: var(--text-dark);
+    background-color: #FFFFFF;
 }
 
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Playfair Display', serif;
+    color: var(--text-dark);
 }
 
 .section-title {
@@ -31,16 +34,16 @@ h1, h2, h3, h4, h5, h6 {
     box-shadow: 0 4px 6px rgba(0,0,0,0.05);
 }
 .navbar-brand {
-    color: var(--primary-color) !important;
+    color: var(--text-dark) !important;
 }
-/* Memaksa teks navbar menjadi gelap agar terlihat */
+/* Memperbaiki teks menu agar terlihat */
 .navbar-nav .nav-link {
-    color: #333333 !important; 
+    color: var(--text-dark) !important; 
     font-weight: 600;
     margin-left: 10px;
 }
 .navbar-nav .nav-link:hover {
-    color: var(--primary-color) !important;
+    color: #FF9EBB !important; /* Pink agak gelap saat di-hover */
 }
 
 /* Jumbotron / Hero Section */
@@ -48,42 +51,72 @@ h1, h2, h3, h4, h5, h6 {
     background-color: var(--primary-color); 
     background-size: cover;
     background-position: center;
-    /* min-height dibuat 100vh agar layar penuh, padding-top agar tidak tertutup navbar */
-    min-height: 100vh; 
-    padding-top: 76px; /* Tinggi navbar */
+    min-height: 100vh; /* Memenuhi 1 layar penuh */
+    padding-top: 80px; /* Memberi jarak agar tidak tertutup navbar */
     position: relative;
 }
+
+/* Overlay dibuat putih transparan agar teks gelap terbaca jelas */
 .hero-section .overlay {
-    background: rgba(0, 0, 0, 0.6); /* Overlay digelapkan sedikit agar teks terbaca */
-    padding: 40px;
-    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.85); 
+    padding: 50px;
+    border-radius: 20px;
     max-width: 800px;
+    color: var(--text-dark) !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Mengubah teks putih bawaan HTML menjadi gelap di dalam overlay */
+.hero-section h1, .hero-section p {
+    color: var(--text-dark) !important;
 }
 
 /* Tombol */
 .btn-primary {
-    background-color: var(--primary-color);
-    border-color: var(--primary-color);
-    color: white;
+    background-color: var(--secondary-color) !important; /* Tombol form jadi Pink */
+    border-color: var(--secondary-color) !important;
+    color: var(--text-dark) !important;
+    font-weight: 600;
 }
 .btn-primary:hover {
-    background-color: #553B29;
-    border-color: #553B29;
+    background-color: #FFA6CF !important;
+    border-color: #FFA6CF !important;
 }
 
-/* Card Produk */
+.btn-warning {
+    background-color: var(--primary-color) !important; /* Tombol "Lihat Produk" jadi Hijau */
+    border-color: var(--primary-color) !important;
+    color: var(--text-dark) !important;
+}
+.btn-warning:hover {
+    background-color: #87D4B8 !important;
+    border-color: #87D4B8 !important;
+}
+
+/* Background section selang-seling */
+.bg-light {
+    background-color: var(--bg-light) !important;
+}
+
+/* Card Hampers & Produk */
 .card {
     transition: transform 0.3s ease;
-    border-radius: 10px;
+    border-radius: 15px;
     overflow: hidden;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05) !important;
 }
 .card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
 }
 
 /* Footer */
 .footer {
-    background-color: #212529;
+    background-color: var(--text-dark) !important;
+}
+.footer p {
+    color: #FFFFFF;
 }
 .social-icons a:hover {
     color: var(--secondary-color) !important;
