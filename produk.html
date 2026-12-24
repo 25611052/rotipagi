@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Produk - Roti Pagi</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR (sama, link disesuaikan) -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/img/logo-roti.jpeg" alt="Logo Roti Pagi" height="40"> Roti Pagi
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="layananDropdown" role="button" data-bs-toggle="dropdown">Layanan</a>
+            <ul class="dropdown-menu" aria-labelledby="layananDropdown">
+              <li><a class="dropdown-item" href="kontak.html#kue-custom">Pemesanan Kue Custom</a></li>
+              <li><a class="dropdown-item" href="kontak.html#pemesanan-online">Pemesanan Online</a></li>
+              <li><a class="dropdown-item" href="kontak.html#hampers">Paket Hampers</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="produk.html">Daftar Produk</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- DAFTAR PRODUK -->
+  <section id="produk" class="py-5" style="margin-top: 80px;">
+    <div class="container">
+      <h2 class="text-center mb-4">Daftar Produk</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="assets/img/produk/almond-croffle.jpg" class="card-img-top" alt="Almond Croffle">
+            <div class="card-body">
+              <h5 class="card-title">Almond Croffle</h5>
+              <p class="card-text">Rp 22.000</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="assets/img/produk/baguette.jpg" class="card-img-top" alt="Baguette">
+            <div class="card-body">
+              <h5 class="card-title">Baguette</h5>
+              <p class="card-text">Rp 22.000</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="assets/img/produk/cinnamon-roll.jpg" class="card-img-top" alt="Cinnamon Roll">
+            <div class="card-body">
+              <h5 class="card-title">Cinnamon Roll</h5>
+              <p class="card-text">Rp 17.000</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="assets/img/produk/cream-bagel.jpg" class="card-img-top" alt="Cream Bagel">
+            <div class="card-body">
+              <h5 class="card-title">Cream Bagel</h5>
+              <p class="card-text">Rp 28.000</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="assets/img/produk/croissant.jpg" class="card-img-top" alt="Croissant">
+            <div class="card-body">
+              <h5 class="card-title">Croissant</h5>
+              <p class="card-text">Rp 18.000</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="assets/img/produk/salted-bread.jpg" class="card-img-top" alt="Salted Bread">
+            <div class="card-body">
+              <h5 class="card-title">Salted Bread</h5>
+              <p class="card-text">Rp 15.000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAKET HAMPERS -->
+  <section id="hampers" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Paket Hampers</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-5">
+          <div class="card h-100 text-center p-4">
+            <h4>Hampers Hemat</h4>
+            <p>Isi: 3 Roti Pilihan + Kartu Ucapan</p>
+            <h3 class="text-warning">Rp 75.000</h3>
+            <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-success">
+              <i class="fab fa-whatsapp"></i> Hubungi via WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <div class="card h-100 text-center p-4">
+            <h4>Hampers Spesial</h4>
+            <p>Isi: 6 Roti Premium + Selai</p>
+            <h3 class="text-warning">Rp 150.000</h3>
+            <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-success">
+              <i class="fab fa-whatsapp"></i> Hubungi via WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 text-center text-white" style="background-color: #2f3e46;">
+    <div class="container">
+      <p class="mb-1">Jl. Kaliurang Km 14, Sleman, Yogyakarta</p>
+      <p class="mb-1">Kontak: 0812-3456-7890 | Email: halo@rotipagi.com</p>
+      <div class="mt-2">
+        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-whatsapp fa-lg"></i></a>
+        <a href="#" class="text-white"><i class="fab fa-tiktok fa-lg"></i></a>
+      </div>
+      <small class="d-block mt-3">&copy; 2026 Roti Pagi. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

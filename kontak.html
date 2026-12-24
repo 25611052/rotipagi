@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layanan & Pemesanan - Roti Pagi</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/img/logo-roti.jpeg" alt="Logo Roti Pagi" height="40"> Roti Pagi
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="layananDropdown" role="button" data-bs-toggle="dropdown">Layanan</a>
+            <ul class="dropdown-menu" aria-labelledby="layananDropdown">
+              <li><a class="dropdown-item" href="kontak.html#kue-custom">Pemesanan Kue Custom</a></li>
+              <li><a class="dropdown-item" href="kontak.html#pemesanan-online">Pemesanan Online</a></li>
+              <li><a class="dropdown-item" href="kontak.html#hampers">Paket Hampers</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="produk.html">Daftar Produk</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PEMESANAN KUE CUSTOM -->
+  <section id="kue-custom" class="py-5" style="margin-top: 80px;">
+    <div class="container">
+      <h2 class="text-center mb-2">Pemesanan Kue Custom</h2>
+      <p class="text-center text-muted mb-4">Pesan kue untuk momen spesial Anda.</p>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form id="formKueCustom" class="p-4 shadow rounded bg-white">
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Nama Lengkap</label>
+                <input type="text" name="nama" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Jenis Kue</label>
+                <select name="jenisKue" class="form-select" required>
+                  <option value="">Pilih Jenis Kue...</option>
+                  <option value="Kue Ulang Tahun">Kue Ulang Tahun</option>
+                  <option value="Kue Pernikahan">Kue Pernikahan</option>
+                  <option value="Snack Box">Snack Box</option>
+                </select>
+              </div>
+            </div>
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Tanggal Pengambilan</label>
+                <input type="date" name="tanggal" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Jumlah Pesanan</label>
+                <input type="number" name="jumlah" class="form-control" min="1" required>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Nomor WhatsApp</label>
+              <input type="tel" name="whatsapp" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-pink w-100">Kirim Pesanan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEMESANAN ONLINE -->
+  <section id="pemesanan-online" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-2">Pemesanan Online</h2>
+      <p class="text-center text-muted mb-4">Pesan roti favorit Anda untuk diantar atau diambil.</p>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form id="formPemesananOnline" class="p-4 shadow rounded bg-white">
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Nama Lengkap</label>
+                <input type="text" name="nama" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Pilihan Produk</label>
+                <select name="produk" class="form-select" required>
+                  <option value="">Pilih Produk...</option>
+                  <option value="Almond Croffle">Almond Croffle</option>
+                  <option value="Baguette">Baguette</option>
+                  <option value="Cinnamon Roll">Cinnamon Roll</option>
+                  <option value="Cream Bagel">Cream Bagel</option>
+                  <option value="Croissant">Croissant</option>
+                  <option value="Salted Bread">Salted Bread</option>
+                </select>
+              </div>
+            </div>
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Jumlah</label>
+                <input type="number" name="jumlah" class="form-control" min="1" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Metode Pengambilan</label>
+                <select name="metode" class="form-select" required>
+                  <option value="">Pilih Metode...</option>
+                  <option value="Ambil di Toko">Ambil di Toko</option>
+                  <option value="Diantar">Diantar</option>
+                </select>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Nomor WhatsApp</label>
+              <input type="tel" name="whatsapp" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-pink w-100">Kirim Pesanan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 text-center text-white" style="background-color: #2f3e46;">
+    <div class="container">
+      <p class="mb-1">Jl. Kaliurang Km 14, Sleman, Yogyakarta</p>
+      <p class="mb-1">Kontak: 0812-3456-7890 | Email: halo@rotipagi.com</p>
+      <div class="mt-2">
+        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-whatsapp fa-lg"></i></a>
+        <a href="#" class="text-white"><i class="fab fa-tiktok fa-lg"></i></a>
+      </div>
+      <small class="d-block mt-3">&copy; 2026 Roti Pagi. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/scripts.js"></script>
+</body>
+</html>
