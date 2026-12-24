@@ -16,7 +16,7 @@
 </head>
 <body id="page-top">
 
-  <!-- NAVBAR -->
+  <!-- NAVBAR MULTI-PAGE -->
   <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
     <div class="container">
       <a class="navbar-brand" href="index.html">
@@ -27,7 +27,7 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="layananDropdown" role="button" data-bs-toggle="dropdown">
               Layanan
@@ -61,10 +61,10 @@
         <div class="col-md-6">
           <p>Roti Pagi adalah toko roti dengan 1 outlet, 5 karyawan, dan sekitar 25 jenis produk.</p>
           <ul class="list-unstyled">
-            <li><i class="fas fa-store me-2"></i> Beli di tempat (Ambil di Toko)</li>
-            <li><i class="fas fa-truck me-2"></i> Pesan antar ke alamat Anda</li>
-            <li><i class="fas fa-clock me-2"></i> Jam buka: setiap hari, 06.00 – 20.00 WIB</li>
-            <li><i class="fas fa-map-marker-alt me-2"></i> Jl. Kaliurang Km 14, Sleman, Yogyakarta</li>
+            <li class="mb-2"><i class="fas fa-store me-2 text-success"></i> Beli di tempat (Ambil di Toko)</li>
+            <li class="mb-2"><i class="fas fa-truck me-2 text-success"></i> Pesan antar ke alamat Anda</li>
+            <li class="mb-2"><i class="fas fa-clock me-2 text-success"></i> Jam buka: setiap hari, 06.00 – 20.00 WIB</li>
+            <li class="mb-2"><i class="fas fa-map-marker-alt me-2 text-success"></i> Jl. Kaliurang Km 14, Sleman, Yogyakarta</li>
           </ul>
         </div>
         <div class="col-md-6">
@@ -72,6 +72,84 @@
                   width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- KENAPA ROTI PAGI -->
+  <section id="keunggulan" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Kenapa Roti Pagi?</h2>
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="p-4 bg-white rounded shadow-sm h-100">
+            <i class="fas fa-bread-slice fa-2x text-warning mb-3"></i>
+            <h5>Freshly Baked</h5>
+            <p class="text-muted mb-0">Setiap pagi sebelum toko buka, roti dan kue dipanggang langsung di outlet.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 bg-white rounded shadow-sm h-100">
+            <i class="fas fa-motorcycle fa-2x text-warning mb-3"></i>
+            <h5>Pesan Antar Cepat</h5>
+            <p class="text-muted mb-0">Pesan online, pilih ambil di toko atau diantar ke alamat Anda.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 bg-white rounded shadow-sm h-100">
+            <i class="fas fa-tags fa-2x text-warning mb-3"></i>
+            <h5>Harga Ramah</h5>
+            <p class="text-muted mb-0">Lebih dari 25 varian roti dan kue dengan harga terjangkau.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREVIEW PRODUK UNGGULAN -->
+  <section id="preview-produk" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Produk Unggulan</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="assets/img/produk/croissant.jpeg" class="card-img-top" alt="Croissant">
+            <div class="card-body">
+              <h5 class="card-title">Croissant</h5>
+              <p class="card-text">Rp 18.000</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="assets/img/produk/cinnamonroll.jpeg" class="card-img-top" alt="Cinnamon Roll">
+            <div class="card-body">
+              <h5 class="card-title">Cinnamon Roll</h5>
+              <p class="card-text">Rp 17.000</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="assets/img/produk/salted-bread.jpeg" class="card-img-top" alt="Salted Bread">
+            <div class="card-body">
+              <h5 class="card-title">Salted Bread</h5>
+              <p class="card-text">Rp 15.000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="produk.html" class="btn btn-outline-success">Lihat Semua Produk</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA PEMESANAN -->
+  <section id="cta" class="py-5 text-center text-white" style="background-color: #6F4E37;">
+    <div class="container">
+      <h2>Ready to Order?</h2>
+      <p>Isi formulir pemesanan online atau kue custom sekarang.</p>
+      <a href="kontak.html" class="btn btn-light btn-lg">Pesan Sekarang</a>
     </div>
   </section>
 
