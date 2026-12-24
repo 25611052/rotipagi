@@ -1,16 +1,19 @@
 // =====================================================
-// GANTI URL DI BAWAH INI DENGAN URL WEB APP APPS SCRIPT
+// ROTI PAGI - SCRIPTS
+// Menangani pengiriman form ke Google Sheets
 // =====================================================
-const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyDenlP0BVXC8gTatTKa4XB2Rjs7iteXFES56Yx0z-8yWt25BrrvhZ5dVIu1iGiMNAl4A/exec';
+
+// URL Web App dari Google Apps Script (ganti dengan URL kamu)
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby7f-ROWbhGyR6V0RByGA2aoWCNAHFj3G2Jwoxsh0tTdPuCfw2y7MH9XrvuW_Y-fpV2Hw/exec';
 
 // =====================================================
 // FORM PEMESANAN KUE CUSTOM
 // =====================================================
 document.getElementById('formKueCustom').addEventListener('submit', async function (e) {
-  e.preventDefault();
+  e.preventDefault(); // Cegah reload halaman
 
   const formData = new FormData(this);
-  formData.append('formType', 'custom');
+  formData.append('formType', 'custom'); // Penanda jenis form
 
   try {
     const response = await fetch(SCRIPT_URL, {
@@ -22,8 +25,7 @@ document.getElementById('formKueCustom').addEventListener('submit', async functi
     if (result.status === 'success') {
       // Tampilkan alert sukses
       document.getElementById('alertKueCustom').classList.remove('d-none');
-      // Kosongkan form
-      this.reset();
+      this.reset(); // Kosongkan form setelah sukses
     } else {
       alert('Gagal mengirim pesanan. Silakan coba lagi.');
     }
@@ -50,9 +52,7 @@ document.getElementById('formPemesananOnline').addEventListener('submit', async 
     const result = await response.json();
 
     if (result.status === 'success') {
-      // Tampilkan alert sukses
       document.getElementById('alertPemesananOnline').classList.remove('d-none');
-      // Kosongkan form
       this.reset();
     } else {
       alert('Gagal mengirim pesanan. Silakan coba lagi.');

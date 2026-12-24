@@ -1,3 +1,51 @@
+/* =====================================================
+   ROTI PAGI - STYLESHEET
+   Identitas visual: Cokelat (#6F4E37), Emas (#D9A441), Krem (#FFF4E0)
+   ===================================================== */
+
+/* ===== VARIABEL WARNA & TIPOGRAFI ===== */
+:root {
+  --primary-color: #6F4E37;    /* Cokelat */
+  --secondary-color: #D9A441;  /* Emas */
+  --bg-light: #FFF4E0;         /* Krem */
+}
+
+/* ===== TIPOGRAFI DASAR ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* ===== SMOOTH SCROLL UNTUK ANCHOR ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== NAVBAR SOLID & TERBACA ===== */
+#mainNav {
+  background-color: #ffffff !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+#mainNav .navbar-brand,
+#mainNav .nav-link {
+  color: #333333 !important;
+}
+
+#mainNav .nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+/* ===== JUMBOTRON: FIX KETUTUP NAVBAR ===== */
+.masthead {
+  padding-top: 120px !important;
+  padding-bottom: 80px !important;
+}
+
 /* ===== HOVER EFFECT KARTU PRODUK ===== */
 .card {
   transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -20,41 +68,20 @@
 
 /* ===== HARGA PRODUK MENONJOL ===== */
 .card-text {
-  color: var(--primary-color, #6F4E37); /* cokelat */
+  color: var(--primary-color); /* Cokelat */
   font-weight: 600;
   font-size: 1.05rem;
 }
 
 /* ===== HARGA HAMPERS ===== */
 .text-warning {
-  color: var(--secondary-color, #D9A441) !important; /* emas */
+  color: var(--secondary-color) !important; /* Emas */
   font-weight: 700;
 }
 
 /* ===== BADGE KECIL DI KARTU ===== */
 .card .badge-harga {
-  background-color: var(--secondary-color, #D9A441);
+  background-color: var(--secondary-color);
   color: #fff;
   font-weight: 600;
-}
-
-/* ===== NAVBAR SOLID & TERBACA ===== */
-#mainNav {
-  background-color: #ffffff !important;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-}
-
-#mainNav .navbar-brand,
-#mainNav .nav-link {
-  color: #333333 !important;
-}
-
-#mainNav .nav-link:hover {
-  color: var(--primary-color, #6F4E37) !important;
-}
-
-/* ===== FIX JUMBOTRON KETUTUP NAVBAR ===== */
-.masthead {
-  padding-top: 120px !important;
-  padding-bottom: 80px !important;
 }
