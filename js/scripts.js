@@ -2,10 +2,10 @@
 // ROTI PAGI - SCRIPTS
 // Menangani pengiriman form ke Google Sheets,
 // notifikasi sukses, perhitungan harga otomatis,
-// toggle alamat pengiriman, dan validasi tanggal
+// toggle alamat pengiriman, validasi tanggal,
+// dan cek tanggal penuh
 // =====================================================
 
-// URL Web App dari Google Apps Script (ganti dengan URL kamu)
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby7f-ROWbhGyR6V0RByGA2aoWCNAHFj3G2Jwoxsh0tTdPuCfw2y7MH9XrvuW_Y-fpV2Hw/exec';
 
 // =====================================================
@@ -16,6 +16,14 @@ document.getElementById('formKueCustom').addEventListener('submit', async functi
 
   const formData = new FormData(this);
   formData.append('formType', 'custom');
+
+  // CEK TANGGAL PENUH
+  const tanggal = formData.get('tanggal');
+  const penuh = await cekTanggalPenuh('custom', tanggal);
+  if (penuh) {
+    alert('Tanggal ' + tanggal + ' sudah penuh. Silakan pilih tanggal lain.');
+    return;
+  }
 
   try {
     const response = await fetch(SCRIPT_URL, {
@@ -47,6 +55,14 @@ document.getElementById('formPemesananOnline').addEventListener('submit', async 
   const formData = new FormData(this);
   formData.append('formType', 'online');
 
+  // CEK TANGGAL PENUH
+  const tanggal = formData.get('tanggal');
+  const penuh = await cekTanggalPenuh('online', tanggal);
+  if (penuh) {
+    alert('Tanggal ' + tanggal + ' sudah penuh. Silakan pilih tanggal lain.');
+    return;
+  }
+
   try {
     const response = await fetch(SCRIPT_URL, {
       method: 'POST',
@@ -67,6 +83,21 @@ document.getElementById('formPemesananOnline').addEventListener('submit', async 
     alert('Terjadi kesalahan saat mengirim pesanan.');
   }
 });
+
+// =====================================================
+// CEK TANGGAL PENUH (maks 5 pesanan per tanggal)
+// =====================================================
+async function cekTanggalPenuh(formType, tanggal) {
+  try {
+    const res = await fetch(SCRIPT_URL);
+    const data = await res.json();
+    const count = (data[formType] && data[formType][tanggal]) || 0;
+    return count >= 5;
+  } catch (error) {
+    console.error('Error cek tanggal:', error);
+    return false; // kalau error, biarkan form tetap jalan
+  }
+}
 
 // =====================================================
 // HARGA ESTIMASI KUE CUSTOM (Jenis × Ukuran)
