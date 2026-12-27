@@ -1,7 +1,8 @@
 // =====================================================
 // ROTI PAGI - SCRIPTS
 // Menangani pengiriman form ke Google Sheets,
-// notifikasi sukses, serta perhitungan harga otomatis
+// notifikasi sukses, perhitungan harga otomatis,
+// toggle alamat pengiriman, dan validasi tanggal
 // =====================================================
 
 // URL Web App dari Google Apps Script (ganti dengan URL kamu)
@@ -27,6 +28,7 @@ document.getElementById('formKueCustom').addEventListener('submit', async functi
       document.getElementById('alertKueCustom').classList.remove('d-none');
       this.reset();
       updateHargaKue();
+      resetAlamat('metodeKueCustom', 'alamatKueCustom');
     } else {
       alert('Gagal mengirim pesanan. Silakan coba lagi.');
     }
@@ -56,6 +58,7 @@ document.getElementById('formPemesananOnline').addEventListener('submit', async 
       document.getElementById('alertPemesananOnline').classList.remove('d-none');
       this.reset();
       updateHarga();
+      resetAlamat('metodeOnline', 'alamatOnline');
     } else {
       alert('Gagal mengirim pesanan. Silakan coba lagi.');
     }
@@ -74,7 +77,6 @@ const hargaKueCustom = {
   "Snack Box":       { "Isi 10 pcs": 25000, "Isi 20 pcs": 45000, "Isi 30 pcs": 65000 }
 };
 
-// Opsi ukuran per jenis kue
 const opsiUkuran = {
   "Kue Ulang Tahun": ["16 cm", "20 cm", "24 cm"],
   "Kue Pernikahan":  ["16 cm", "20 cm", "24 cm"],
@@ -87,7 +89,6 @@ const inputJumlahKue = document.querySelector('#formKueCustom input[name="jumlah
 const inputHargaKue = document.getElementById('hargaKue');
 const inputTotalKue = document.getElementById('totalKue');
 
-// Ubah opsi ukuran sesuai jenis kue
 function updateOpsiUkuran() {
   const jenis = selectJenisKue.value;
   selectUkuran.innerHTML = '<option value="">Pilih Ukuran...</option>';
@@ -151,6 +152,42 @@ if (selectProduk) {
   selectProduk.addEventListener('change', updateHarga);
   inputJumlah.addEventListener('input', updateHarga);
 }
+
+// =====================================================
+// TOGGLE ALAMAT PENGIRIMAN (Muncul jika pilih "Diantar")
+// =====================================================
+function setupAlamat(metodeId, alamatId) {
+  const selectMetode = document.getElementById(metodeId);
+  const alamat = document.getElementById(alamatId);
+  const textareaAlamat = alamat.querySelector('textarea[name="alamat"]');
+
+  if (!selectMetode) return;
+
+  selectMetode.addEventListener('change', function () {
+    if (this.value === 'Diantar') {
+      alamat.classList.remove('d-none');
+      textareaAlamat.setAttribute('required', 'required');
+    } else {
+      alamat.classList.add('d-none');
+      textareaAlamat.removeAttribute('required');
+      textareaAlamat.value = '';
+    }
+  });
+}
+
+function resetAlamat(metodeId, alamatId) {
+  const selectMetode = document.getElementById(metodeId);
+  const alamat = document.getElementById(alamatId);
+  const textareaAlamat = alamat.querySelector('textarea[name="alamat"]');
+
+  if (selectMetode) selectMetode.value = '';
+  alamat.classList.add('d-none');
+  textareaAlamat.removeAttribute('required');
+  textareaAlamat.value = '';
+}
+
+setupAlamat('metodeKueCustom', 'alamatKueCustom');
+setupAlamat('metodeOnline', 'alamatOnline');
 
 // =====================================================
 // VALIDASI TANGGAL: TIDAK BOLEH MASA LALU

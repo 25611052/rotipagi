@@ -96,11 +96,17 @@
             <!-- METODE PENGAMBILAN -->
             <div class="mb-3">
               <label class="form-label">Metode Pengambilan</label>
-              <select name="metode" class="form-select" required>
+              <select name="metode" class="form-select" id="metodeKueCustom" required>
                 <option value="">Pilih Metode...</option>
                 <option value="Ambil di Toko">Ambil di Toko</option>
                 <option value="Diantar">Diantar</option>
               </select>
+            </div>
+
+            <!-- ALAMAT PENGIRIMAN (muncul jika Diantar) -->
+            <div class="mb-3 d-none" id="alamatKueCustom">
+              <label class="form-label">Alamat Pengiriman</label>
+              <textarea name="alamat" class="form-control" rows="2" placeholder="Tulis alamat lengkap pengiriman"></textarea>
             </div>
 
             <!-- HARGA ESTIMASI -->
@@ -159,12 +165,18 @@
               </div>
               <div class="col-md-6">
                 <label class="form-label">Metode Pengambilan</label>
-                <select name="metode" class="form-select" required>
+                <select name="metode" class="form-select" id="metodeOnline" required>
                   <option value="">Pilih Metode...</option>
                   <option value="Ambil di Toko">Ambil di Toko</option>
                   <option value="Diantar">Diantar</option>
                 </select>
               </div>
+            </div>
+
+            <!-- ALAMAT PENGIRIMAN (muncul jika Diantar) -->
+            <div class="mb-3 d-none" id="alamatOnline">
+              <label class="form-label">Alamat Pengiriman</label>
+              <textarea name="alamat" class="form-control" rows="2" placeholder="Tulis alamat lengkap pengiriman"></textarea>
             </div>
 
             <!-- TANGGAL PENGAMBILAN -->
