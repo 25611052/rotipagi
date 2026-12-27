@@ -26,7 +26,7 @@ document.getElementById('formKueCustom').addEventListener('submit', async functi
     if (result.status === 'success') {
       document.getElementById('alertKueCustom').classList.remove('d-none');
       this.reset();
-      updateHargaKue(); // reset tampilan harga
+      updateHargaKue();
     } else {
       alert('Gagal mengirim pesanan. Silakan coba lagi.');
     }
@@ -55,7 +55,7 @@ document.getElementById('formPemesananOnline').addEventListener('submit', async 
     if (result.status === 'success') {
       document.getElementById('alertPemesananOnline').classList.remove('d-none');
       this.reset();
-      updateHarga(); // reset tampilan harga
+      updateHarga();
     } else {
       alert('Gagal mengirim pesanan. Silakan coba lagi.');
     }
@@ -66,30 +66,61 @@ document.getElementById('formPemesananOnline').addEventListener('submit', async 
 });
 
 // =====================================================
-// HARGA ESTIMASI KUE CUSTOM (Form Kue Custom)
+// HARGA ESTIMASI KUE CUSTOM (Jenis × Ukuran)
+// =====================================================
+// =====================================================
+// HARGA ESTIMASI KUE CUSTOM (Jenis × Ukuran)
 // =====================================================
 const hargaKueCustom = {
-  "Kue Ulang Tahun": 150000,
-  "Kue Pernikahan": 500000,
-  "Snack Box": 25000
+  "Kue Ulang Tahun": { "16 cm": 150000, "20 cm": 250000, "24 cm": 400000 },
+  "Kue Pernikahan":  { "16 cm": 300000, "20 cm": 500000, "24 cm": 800000 },
+  "Snack Box":       { "Isi 10 pcs": 25000, "Isi 20 pcs": 45000, "Isi 30 pcs": 65000 }
+};
+
+// Opsi ukuran per jenis kue
+const opsiUkuran = {
+  "Kue Ulang Tahun": ["16 cm", "20 cm", "24 cm"],
+  "Kue Pernikahan":  ["16 cm", "20 cm", "24 cm"],
+  "Snack Box":       ["Isi 10 pcs", "Isi 20 pcs", "Isi 30 pcs"]
 };
 
 const selectJenisKue = document.querySelector('select[name="jenis_kue"]');
+const selectUkuran = document.getElementById('ukuranKue');
 const inputJumlahKue = document.querySelector('#formKueCustom input[name="jumlah"]');
 const inputHargaKue = document.getElementById('hargaKue');
 const inputTotalKue = document.getElementById('totalKue');
 
+// Ubah opsi ukuran sesuai jenis kue
+function updateOpsiUkuran() {
+  const jenis = selectJenisKue.value;
+  selectUkuran.innerHTML = '<option value="">Pilih Ukuran...</option>';
+
+  if (opsiUkuran[jenis]) {
+    opsiUkuran[jenis].forEach(function (u) {
+      const opt = document.createElement('option');
+      opt.value = u;
+      opt.textContent = u;
+      selectUkuran.appendChild(opt);
+    });
+  }
+}
+
 function updateHargaKue() {
   const jenis = selectJenisKue.value;
+  const ukuran = selectUkuran.value;
   const jumlah = parseInt(inputJumlahKue.value) || 0;
-  const harga = hargaKueCustom[jenis] || 0;
+  const harga = (hargaKueCustom[jenis] && hargaKueCustom[jenis][ukuran]) || 0;
 
   inputHargaKue.value = harga ? 'Rp ' + harga.toLocaleString('id-ID') : '';
   inputTotalKue.value = harga && jumlah ? 'Rp ' + (harga * jumlah).toLocaleString('id-ID') : '';
 }
 
 if (selectJenisKue) {
-  selectJenisKue.addEventListener('change', updateHargaKue);
+  selectJenisKue.addEventListener('change', function () {
+    updateOpsiUkuran();
+    updateHargaKue();
+  });
+  selectUkuran.addEventListener('change', updateHargaKue);
   inputJumlahKue.addEventListener('input', updateHargaKue);
 }
 
