@@ -68,9 +68,6 @@ document.getElementById('formPemesananOnline').addEventListener('submit', async 
 // =====================================================
 // HARGA ESTIMASI KUE CUSTOM (Jenis × Ukuran)
 // =====================================================
-// =====================================================
-// HARGA ESTIMASI KUE CUSTOM (Jenis × Ukuran)
-// =====================================================
 const hargaKueCustom = {
   "Kue Ulang Tahun": { "16 cm": 150000, "20 cm": 250000, "24 cm": 400000 },
   "Kue Pernikahan":  { "16 cm": 300000, "20 cm": 500000, "24 cm": 800000 },
@@ -154,3 +151,11 @@ if (selectProduk) {
   selectProduk.addEventListener('change', updateHarga);
   inputJumlah.addEventListener('input', updateHarga);
 }
+
+// =====================================================
+// VALIDASI TANGGAL: TIDAK BOLEH MASA LALU
+// =====================================================
+const today = new Date().toISOString().split('T')[0];
+document.querySelectorAll('input[type="date"]').forEach(function (el) {
+  el.setAttribute('min', today);
+});
