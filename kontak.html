@@ -106,7 +106,7 @@
             <!-- HARGA ESTIMASI -->
             <div class="row mb-3">
               <div class="col-md-6">
-                <label class="form-label">Harga Estimasi / Kue</label>
+                <label class="form-label">Harga Estimasi</label>
                 <input type="text" id="hargaKue" class="form-control" readonly placeholder="Pilih jenis & ukuran kue terlebih dahulu">
               </div>
               <div class="col-md-6">
@@ -127,81 +127,80 @@
   </section>
 
   <!-- PEMESANAN ONLINE -->
-  <!-- PEMESANAN ONLINE -->
-<section id="pemesanan-online" class="py-5 bg-light">
-  <div class="container">
-    <h2 class="text-center mb-2">Pemesanan Online</h2>
-    <p class="text-center text-muted mb-4">Pesan roti favorit Anda untuk diantar atau diambil.</p>
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <form id="formPemesananOnline" class="p-4 shadow rounded bg-white">
-          <div class="row mb-3">
-            <div class="col-md-6">
-              <label class="form-label">Nama Lengkap</label>
-              <input type="text" name="nama" class="form-control" pattern="[A-Za-z ]{2,50}" title="Nama hanya boleh huruf dan spasi, minimal 2 karakter" required>
+  <section id="pemesanan-online" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-2">Pemesanan Online</h2>
+      <p class="text-center text-muted mb-4">Pesan roti favorit Anda untuk diantar atau diambil.</p>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form id="formPemesananOnline" class="p-4 shadow rounded bg-white">
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Nama Lengkap</label>
+                <input type="text" name="nama" class="form-control" pattern="[A-Za-z ]{2,50}" title="Nama hanya boleh huruf dan spasi, minimal 2 karakter" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Pilihan Produk</label>
+                <select name="produk" class="form-select" required>
+                  <option value="">Pilih Produk...</option>
+                  <option value="Almond Croffle">Almond Croffle</option>
+                  <option value="Baguette">Baguette</option>
+                  <option value="Cinnamon Roll">Cinnamon Roll</option>
+                  <option value="Cream Bagel">Cream Bagel</option>
+                  <option value="Croissant">Croissant</option>
+                  <option value="Salted Bread">Salted Bread</option>
+                </select>
+              </div>
             </div>
-            <div class="col-md-6">
-              <label class="form-label">Pilihan Produk</label>
-              <select name="produk" class="form-select" required>
-                <option value="">Pilih Produk...</option>
-                <option value="Almond Croffle">Almond Croffle</option>
-                <option value="Baguette">Baguette</option>
-                <option value="Cinnamon Roll">Cinnamon Roll</option>
-                <option value="Cream Bagel">Cream Bagel</option>
-                <option value="Croissant">Croissant</option>
-                <option value="Salted Bread">Salted Bread</option>
-              </select>
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Jumlah</label>
+                <input type="number" name="jumlah" class="form-control" min="1" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Metode Pengambilan</label>
+                <select name="metode" class="form-select" required>
+                  <option value="">Pilih Metode...</option>
+                  <option value="Ambil di Toko">Ambil di Toko</option>
+                  <option value="Diantar">Diantar</option>
+                </select>
+              </div>
             </div>
-          </div>
-          <div class="row mb-3">
-            <div class="col-md-6">
-              <label class="form-label">Jumlah</label>
-              <input type="number" name="jumlah" class="form-control" min="1" required>
-            </div>
-            <div class="col-md-6">
-              <label class="form-label">Metode Pengambilan</label>
-              <select name="metode" class="form-select" required>
-                <option value="">Pilih Metode...</option>
-                <option value="Ambil di Toko">Ambil di Toko</option>
-                <option value="Diantar">Diantar</option>
-              </select>
-            </div>
-          </div>
 
-          <!-- TANGGAL PENGAMBILAN / PENGIRIMAN -->
-          <div class="row mb-3">
-            <div class="col-md-6">
-              <label class="form-label">Tanggal Pengambilan / Pengiriman</label>
-              <input type="date" name="tanggal" class="form-control" required>
+            <!-- TANGGAL PENGAMBILAN -->
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Tanggal Pengambilan</label>
+                <input type="date" name="tanggal" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Nomor WhatsApp</label>
+                <input type="tel" name="wa" class="form-control" pattern="[0-9]{10,15}" title="Nomor WhatsApp harus 10–15 digit angka" required>
+              </div>
             </div>
-            <div class="col-md-6">
-              <label class="form-label">Nomor WhatsApp</label>
-              <input type="tel" name="wa" class="form-control" pattern="[0-9]{10,15}" title="Nomor WhatsApp harus 10–15 digit angka" required>
-            </div>
-          </div>
 
-          <!-- HARGA OTOMATIS -->
-          <div class="row mb-3">
-            <div class="col-md-6">
-              <label class="form-label">Harga Produk</label>
-              <input type="text" id="hargaProduk" class="form-control" readonly placeholder="Pilih produk terlebih dahulu">
+            <!-- HARGA OTOMATIS -->
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Harga Produk</label>
+                <input type="text" id="hargaProduk" class="form-control" readonly placeholder="Pilih produk terlebih dahulu">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Total Harga</label>
+                <input type="text" id="totalHarga" class="form-control" readonly placeholder="Otomatis dihitung">
+              </div>
             </div>
-            <div class="col-md-6">
-              <label class="form-label">Total Harga</label>
-              <input type="text" id="totalHarga" class="form-control" readonly placeholder="Otomatis dihitung">
+
+            <div id="alertPemesananOnline" class="alert alert-success d-none mt-3" role="alert">
+              Terima kasih! Pesanan online Anda sudah kami terima.
             </div>
-          </div>
 
-          <div id="alertPemesananOnline" class="alert alert-success d-none mt-3" role="alert">
-            Terima kasih! Pesanan online Anda sudah kami terima.
-          </div>
-
-          <button type="submit" class="btn btn-success w-100">Kirim Pesanan</button>
-        </form>
+            <button type="submit" class="btn btn-success w-100">Kirim Pesanan</button>
+          </form>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
   <!-- PAKET HAMPERS -->
   <section id="hampers" class="py-5">
