@@ -95,7 +95,7 @@ async function cekTanggalPenuh(formType, tanggal) {
     return count >= 5;
   } catch (error) {
     console.error('Error cek tanggal:', error);
-    return false; // kalau error, biarkan form tetap jalan
+    return false;
   }
 }
 
