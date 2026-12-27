@@ -73,6 +73,19 @@
                 <input type="number" name="jumlah" class="form-control" min="1" required>
               </div>
             </div>
+
+            <!-- HARGA ESTIMASI KUE CUSTOM -->
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Harga Estimasi / Kue</label>
+                <input type="text" id="hargaKue" class="form-control" readonly placeholder="Pilih jenis kue terlebih dahulu">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Total Estimasi</label>
+                <input type="text" id="totalKue" class="form-control" readonly placeholder="Otomatis dihitung">
+              </div>
+            </div>
+
             <div class="mb-3">
               <label class="form-label">Nomor WhatsApp</label>
               <input type="tel" name="wa" class="form-control" pattern="[0-9]{10,15}" title="Nomor WhatsApp harus 10–15 digit angka" required>
@@ -129,6 +142,19 @@
                 </select>
               </div>
             </div>
+
+            <!-- HARGA OTOMATIS PRODUK -->
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Harga Produk</label>
+                <input type="text" id="hargaProduk" class="form-control" readonly placeholder="Pilih produk terlebih dahulu">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Total Harga</label>
+                <input type="text" id="totalHarga" class="form-control" readonly placeholder="Otomatis dihitung">
+              </div>
+            </div>
+
             <div class="mb-3">
               <label class="form-label">Nomor WhatsApp</label>
               <input type="tel" name="wa" class="form-control" pattern="[0-9]{10,15}" title="Nomor WhatsApp harus 10–15 digit angka" required>
